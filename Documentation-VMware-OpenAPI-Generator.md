@@ -1,4 +1,4 @@
-# Code Base Workflow for VMware OpenAPI Generator
+# Workflow for VMware OpenAPI Generator
 
 The documentation provides a guide to the working of VMWare Openapi Generator, the workflow execution and explanation of the work performed by each function. Prerequisites for understanding the documentation require being familiar with the structure of [swagger](https://swagger.io/docs/specification/2-0/what-is-swagger/) and [openapi](https://swagger.io/docs/specification/about/) specification files. 
 
